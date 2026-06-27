@@ -1,8 +1,6 @@
-# Game Walkthrough 
-
 ## Overview
 
-This game is structured across **4 Rounds** that unlock progressively. Progress is tracked via `persistent` variables, meaning it carries over across sessions. The player must click **Start** each time to advance.
+Codes to generate CG and animation.
 
 ## Some animation is done via first run trajectory simulation in cartesian coordinate and project onto hex canvas.
 
@@ -46,17 +44,3 @@ Start (×3+)
                         └── Round 4 — loops forever
 ```
 
----
-
-## Full Progression Checklist
-
-- [ ] Click Start × 3 to unlock Round 1 choices
-- [ ] See `ending_accident`
-- [ ] See `ending_False`
-- [ ] See `ending_TrueTrue`
-- [ ] See `ending_TrueFalse`
-- [ ] Each ending must be reached by playing from the beginning — save-loading the choice page won't count
-- [ ] See Round 1.5 true ending scene
-- [ ] Complete Round 2
-- [ ] Complete Round 3
-- [ ] Round 4 unlocked — loops forever
