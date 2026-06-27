@@ -4,7 +4,7 @@
 
 This game is structured across **4 Rounds** that unlock progressively. Progress is tracked via `persistent` variables, meaning it carries over across sessions. The player must click **Start** each time to advance.
 
-Some animation is done via first run trajectory simulation in cartesian coordinate and project onto hex canvas.
+## Some animation is done via first run trajectory simulation in cartesian coordinate and project onto hex canvas.
 
 TRAJECTRY_landing_animation.py
 https://github.com/user-attachments/assets/aa8b413e-d64d-47ea-9a72-65a2f8c5532d
