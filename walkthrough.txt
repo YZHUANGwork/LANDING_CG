@@ -1,0 +1,141 @@
+# The script of the game goes in this file.
+
+# Declare characters used by this game. The color argument colorizes the
+# name of the character.
+
+define w = Character("Wanderer")
+define j = Character("J")
+define k = Character("K")
+define o = Character("???")
+
+# DEV MENU remove before shipping
+#    menu:
+#        "Play normally":
+#            pass
+#        "Reset all progress (DEV)":
+#            $ persistent.landing_count = 0
+#            $ persistent.endings_seen = set()
+
+# The game starts here.
+default persistent.landing_count = 0
+default persistent.endings_seen = set()
+define ALL_ENDINGS = set(["ending_accident", "ending_False", "ending_TrueTrue", "ending_TrueFalse"])
+
+label start:
+    # Determine which round the player is in and jump there.
+    if persistent.endings_seen >= ALL_ENDINGS  and persistent.landing_count >= 6:
+        if "ROUND3" in persistent.endings_seen:
+            # Round 3 done stay on Round 4 forever.
+            jump round_four_start
+        elif "ROUND2" in persistent.endings_seen:
+            # Round 2 done go to Round 3.
+            jump round_three_start
+        elif "TRUE_ENDING_SEEN" in persistent.endings_seen:
+            # Round 1.5 already seen go to Round 2.
+            jump round_two_start
+        else:
+            # All Round 1 endings collected but Round 1.5 not yet seen.
+            jump round_one_point_five
+    else:
+        jump route_one_start
+
+# ---------------------------------------------------------------------------
+# ROUND 1 landing_count gating + four endings
+# ---------------------------------------------------------------------------
+******
+
+label route_one_start:
+    if persistent.landing_count == 0:
+        ******
+        $ persistent.landing_count += 1
+        return
+    elif persistent.landing_count == 1:
+        ******
+        $ persistent.landing_count += 1
+        return
+    else:
+        ******
+        $ persistent.landing_count += 1
+        
+        ******
+        menu:
+            "Repair shell":
+                jump ending_accident
+
+            "Do not repair":
+                ******
+                
+                menu:
+                    "Repair shell":
+                        ******
+                        menu:
+                            "Yes":
+                                jump ending_TrueTrue
+
+                            "No":
+                                jump ending_TrueFalse
+
+                    "Do not repair":
+                        jump ending_False
+
+    return
+
+label ending_accident:
+    ******
+    $ persistent.endings_seen.add("ending_accident")
+    jump round_one_ending_check
+    
+label ending_False:
+    ******
+    $ persistent.endings_seen.add("ending_False")
+    jump round_one_ending_check
+    
+label ending_TrueFalse:
+    ******
+    $ persistent.endings_seen.add("ending_TrueFalse")
+    jump round_one_ending_check
+
+label ending_TrueTrue:
+    ******
+    $ persistent.endings_seen.add("ending_TrueTrue")
+    
+    jump round_one_ending_check
+
+# Runs after every Round 1 ending. Just return â€” start label handles routing.
+label round_one_ending_check:
+    return
+
+# ---------------------------------------------------------------------------
+# ROUND 1.5 one-time scene after all Round 1 endings are collected
+# ---------------------------------------------------------------------------
+
+label round_one_point_five:
+    ******
+    $ persistent.endings_seen.add("TRUE_ENDING_SEEN")
+    return
+
+# ---------------------------------------------------------------------------
+# ROUND 2 linear read-through; player must click Start again for Round 3
+# ---------------------------------------------------------------------------
+
+label round_two_start:
+    ******
+    $ persistent.endings_seen.add("ROUND2")
+    return
+    
+# ---------------------------------------------------------------------------
+# ROUND 3 linear read-through; player must click Start again for Round 4
+# ---------------------------------------------------------------------------
+
+label round_three_start:
+    ******
+    $ persistent.endings_seen.add("ROUND3")
+    return
+
+# ---------------------------------------------------------------------------
+# ROUND 4 plays every time player clicks Start; loops forever
+# ---------------------------------------------------------------------------
+
+label round_four_start:
+    ******
+    return
