@@ -16,7 +16,7 @@ Codes to generate CG and animation for game https://ub001.itch.io/landing
 
 ---
 
-**[TRAJECTRY_petal_sim.py](TRAJECTRY_petal_sim.py)** + **[TRAJECTRY_fire_sim.py](TRAJECTRY_fire_sim.py)** → **[route3_animation.py](route3_animation.py)** — linear and quadratic drag force and heat equation.
+**[TRAJECTRY_petal_sim.py](TRAJECTRY_petal_sim.py)** + **[TRAJECTRY_fire_sim.py](TRAJECTRY_fire_sim.py)** → **[route3_animation.py](route3_animation.py)** — 0-33s: linear and quadratic drag force, 43s-end: heat equation.
 
 <video src="https://github.com/user-attachments/assets/517ed4e4-f084-439f-8b54-3f826d0bef2e" controls width="100%"></video>
 
