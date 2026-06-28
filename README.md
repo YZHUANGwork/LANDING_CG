@@ -10,13 +10,13 @@ Codes to generate CG and animation for game https://ub001.itch.io/landing
 
 ---
 
-**[TRAJECTRY_pcle_sim.py](TRAJECTRY_pcle_sim.py)** → **[route2_animation_escape.py](route2_animation_escape.py)** — particle trajectory simulation
+**[TRAJECTRY_pcle_sim.py](TRAJECTRY_pcle_sim.py)** → **[route2_animation_escape.py](route2_animation_escape.py)** — particle trajectory simulation in geomagnetic field
 
 <video src="https://github.com/user-attachments/assets/9ce17773-6af7-47e8-806c-a086ff35c8f0" controls width="100%"></video>
 
 ---
 
-**[TRAJECTRY_petal_sim.py](TRAJECTRY_petal_sim.py)** + **[TRAJECTRY_fire_sim.py](TRAJECTRY_fire_sim.py)** → **[route3_animation.py](route3_animation.py)** — petal and fire simulation
+**[TRAJECTRY_petal_sim.py](TRAJECTRY_petal_sim.py)** + **[TRAJECTRY_fire_sim.py](TRAJECTRY_fire_sim.py)** → **[route3_animation.py](route3_animation.py)** — linear and quadratic drag force and heat equation.
 
 <video src="https://github.com/user-attachments/assets/517ed4e4-f084-439f-8b54-3f826d0bef2e" controls width="100%"></video>
 
