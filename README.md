@@ -2,8 +2,19 @@
 
 Codes to generate CG and animation for game https://ub001.itch.io/landing
 
-## Some animations were created by projecting simulated trajectories onto the canvas.
 
+**Sample CG**
+
+<img width="1300" height="740" alt="station_scene_1st_004" src="https://github.com/user-attachments/assets/7bad5c17-b0b4-45d6-a86b-34307d30adff" />
+<img width="1300" height="740" alt="end2_scene_005" src="https://github.com/user-attachments/assets/963b1f3a-86b0-466a-bc1e-9534e8cf567d" />
+<img width="1300" height="740" alt="end3_scene_006" src="https://github.com/user-attachments/assets/8caf615e-0d27-4a35-8906-7489e434e72d" />
+<img width="1300" height="740" alt="end2_scene_002" src="https://github.com/user-attachments/assets/ae3e3c15-f13e-4326-8f18-ee27163e755e" />
+<img width="1300" height="740" alt="end3_scene_004" src="https://github.com/user-attachments/assets/df501442-7095-411b-93da-358d969a609f" />
+<img width="1300" height="740" alt="end2_scene_004" src="https://github.com/user-attachments/assets/b1e728d2-d8a5-4c45-a9a6-f08eec507c14" />
+<img width="1300" height="740" alt="field_scene_CLOSESHOT_3rd_001" src="https://github.com/user-attachments/assets/17f8e27e-05c6-48d8-8963-fb871986f51c" />
+<img width="1300" height="740" alt="pier_scene_004" src="https://github.com/user-attachments/assets/f491b003-2d90-47b8-9d7d-3f53c793cc4e" />
+
+## Some animations were created by projecting simulated trajectories onto the canvas.
 **[TRAJECTRY_landing_animation.py](TRAJECTRY_landing_animation.py)** — landing trajectory simulation projected onto hex canvas
 
 <video src="https://github.com/user-attachments/assets/aa8b413e-d64d-47ea-9a72-65a2f8c5532d" controls width="100%"></video>
