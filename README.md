@@ -1,6 +1,6 @@
 ## Overview
 
-Codes to generate CG and animation for game https://ub001.itch.io/landing
+Codes to generate CG and animation for visual novel, https://ub001.itch.io/landing
 
 
 **Sample CG**
